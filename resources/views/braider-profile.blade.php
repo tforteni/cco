@@ -3,8 +3,6 @@
         <p class="text-tahini text-4xl font-schoolbook">Hi, {{ $braider->user->name }}!</p>
     </div>
 
-    <!-- Look to braider-profile2.blade.php for good initial design -->
-
     <!-- Simplified Section with Link to the Calendar -->
     <div class="bg-light-navy rounded-md p-10 m-10 border-2 border-navy-highlight text-center">
         <p class="text-light font-semibold text-4xl mb-4">Manage Your Appointments</p>
